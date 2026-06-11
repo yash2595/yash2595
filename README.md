@@ -1,23 +1,23 @@
 # 👋 Hi, I'm Yash Mishra!
 
 ### 💻 Full-Stack Web Developer & Backend Enthusiast
-I am a passionate developer focused on building scalable web applications, mastering Data Structures & Algorithms, and diving deep into system architecture. I love building smart solutions and collaborating on impactful tech projects.
+Building scalable web apps, optimizing backend architectures, and solving complex algorithmic challenges.
 
 ---
 
 ## 🌐 Connect with me:
 <p align="left">
 <a href="https://www.linkedin.com/in/yash-mishra-dev/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> 
-<a href="mailto:yashmishra2147@gmail.com" target="blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:yashmishra2147@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-## 🚀 About Me
-* 🛠️ Deeply focused on **Full-Stack Development** using the **MERN Stack** and **Java Engineering**.
-* ⚙️ Exploring backend infrastructure, robust architectures, and tools like **.NET Core** and **Docker**.
-* 🧠 Actively sharpening problem-solving skills through **Data Structures & Algorithms (DSA)**.
-* 🏆 Passionate about building real-world solutions under pressure — love leading teams and innovating at **Hackathons**!
+## 🚀 Quick About Me
+* 🌐 **Tech Stack:** Specialized in **MERN Stack** development & **Java Engineering**.
+* 🧠 **Problem Solving:** Actively cracking **Data Structures & Algorithms (DSA)** challenges.
+* 🏆 **Hackathons:** Passionate team leader who loves building fast-paced, real-world tech solutions.
+* 💻 **Project Focus:** Interested in building smart, reliable full-stack applications.
 
 ---
 
@@ -36,10 +36,8 @@ I am a passionate developer focused on building scalable web applications, maste
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
 
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) 
 ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) 
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) 
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
@@ -55,13 +53,13 @@ I am a passionate developer focused on building scalable web applications, maste
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yash2595&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" width="60%" />
 </p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=yash2595&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## 📈 Coding Activity Graph
+![](https://github-readme-activity-graph.vercel.app/graph?username=yash2595&theme=react-dark)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 <p align="right">
-<img src="https://komarev.com/ghpvc/?username=yash2595&icon=0&color=0" alt="Views" />
+<img src="https://komarev.com/ghpvc/?username=yash2595&color=blue&style=flat-square" alt="Views" />
 </p>
