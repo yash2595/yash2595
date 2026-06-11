@@ -7,8 +7,12 @@ Building scalable web apps, optimizing backend architectures, and solving comple
 
 ## 🌐 Connect with me:
 <p align="left">
-<a href="https://www.linkedin.com/in/yash-mishra-dev/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> 
-<a href="mailto:yashmishra2147@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/yash-mishra-dev/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a> 
+<a href="mailto:yashmishra2147@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 </p>
 
 ---
@@ -21,9 +25,9 @@ Building scalable web apps, optimizing backend architectures, and solving comple
 
 ---
 
-## 🐍 My GitHub Contribution Snake
+## 📊 My Contribution Graph 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yash2595/yash2595/output/github-contribution-grid-snake.svg" alt="Snake Game" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yash2595&theme=react-dark&bg_color=0d1117&hide_border=true" alt="Yash's Contribution Graph" width="100%" />
 </p>
 
 ---
@@ -52,9 +56,6 @@ Building scalable web apps, optimizing backend architectures, and solving comple
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=yash2595&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" width="60%" />
 </p>
-
-## 📈 Coding Activity Graph
-![](https://github-readme-activity-graph.vercel.app/graph?username=yash2595&theme=react-dark)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
