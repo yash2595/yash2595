@@ -2,7 +2,7 @@
 
 <img src="./banner.svg" width="100%" alt="Yash Mishra — Full-Stack Developer" />
 
-<a href="https://www.linkedin.com/in/yash-mishra-dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=I+don%27t+build+demos.+I+ship+live+platforms.;MyLAT+%26+HRMS+%E2%80%94+built%2C+led+%26+running+in+production;Now+building+Saarthi+%E2%80%94+AI+that+speaks+your+language" alt="Typing intro" /></a>
+### I don't build demos. I ship live platforms.
 
 
 ---
@@ -130,20 +130,17 @@ Speak naturally — *"yeh mehnga hai, 1500 ke andar dusra dikhao"* — Saarthi u
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=laravel,php,react,ts,js,python,fastapi,electron,nodejs,mysql,mongodb,docker,git,github,vercel,tailwind,nextjs,java&perline=9" alt="Tech stack" />
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Core%20PHP](https://img.shields.io/badge/Core%20PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
 </div>
 
 ---
 
-## 📊 GitHub Activity
+## 📊 Impact at a Glance
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=yash2595&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" height="165" />
-<img src="https://streak-stats.demolab.com/?user=yash2595&theme=tokyonight&hide_border=true" height="165" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yash2595&theme=react-dark&bg_color=0d1117&hide_border=true" width="100%" />
+<img src="./impact.svg" width="100%" alt="2 live platforms led, 5 main projects, 21 repositories built" />
 
 </div>
 
