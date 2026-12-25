@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=YASH%20MISHRA&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Live%20Platforms%20%C2%B7%20AI%20%26%20Voice%20Products&descAlignY=58&descSize=18" width="100%" />
 
-<a href="https://www.linkedin.com/in/yash-mishra-dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=I+build+products+real+people+use+every+day;Led+MyLAT+%26+HRMS+%E2%80%94+live+production+platforms;Building+Saarthi+%E2%80%94+Hinglish+voice-first+AI;Boliye%2C+Saarthi+karega+%F0%9F%8E%99%EF%B8%8F" alt="Typing intro" /></a>
+<a href="https://www.linkedin.com/in/yash-mishra-dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=58A6FF&center=true&vCenter=true&width=820&lines=I+don%27t+build+demos.+I+ship+live+platforms.;MyLAT+%26+HRMS+%E2%80%94+built%2C+led+%26+running+in+production;Now+building+Saarthi+%E2%80%94+AI+that+speaks+your+language" alt="Typing intro" /></a>
 
 <br/>
 
@@ -12,6 +12,20 @@
 ![Location](https://img.shields.io/badge/%F0%9F%93%8D-Ghaziabad%2C%20India-1f6feb?style=for-the-badge)
 
 </div>
+
+---
+
+<div align="center">
+
+### Most developers show projects. I show systems running live.
+
+</div>
+
+I'm a full-stack developer who **builds, leads and ships complete platforms** — not tutorials, not clones. **[MyLAT](https://mylatindia.com/)** runs real level-assessment exams with proctoring and QR-verified certificates. **[HRMS](https://hrms.e2vllp.com)** runs a company's daily workforce — five role portals, desktop activity tracking, attendance, leave, overtime and reports. I owned both end to end: architecture, development, testing, deployment and live support.
+
+Now I'm building **Saarthi** — a Hinglish voice-first AI companion for the millions who think in Hindi and type in English. Speak naturally, watch every step on screen, and nothing happens without your confirmation. **Boliye, Saarthi karega.** 🎙️
+
+> **My rule is simple:** if it isn't live, tested and useful to real people, it isn't done.
 
 ---
 
