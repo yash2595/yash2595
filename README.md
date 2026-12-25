@@ -4,14 +4,6 @@
 
 <a href="https://www.linkedin.com/in/yash-mishra-dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=I+don%27t+build+demos.+I+ship+live+platforms.;MyLAT+%26+HRMS+%E2%80%94+built%2C+led+%26+running+in+production;Now+building+Saarthi+%E2%80%94+AI+that+speaks+your+language" alt="Typing intro" /></a>
 
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-mishra-dev/)
-[![Email](https://img.shields.io/badge/Email-Write%20to%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashmishra2147@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolioapp-xi-two.vercel.app)
-![Location](https://img.shields.io/badge/%F0%9F%93%8D-Ghaziabad%2C%20India-1f6feb?style=for-the-badge)
-
-</div>
 
 ---
 
@@ -28,6 +20,16 @@ Now I'm building **Saarthi** — a Hinglish voice-first AI companion for the mil
 > **My rule is simple:** if it isn't live, tested and useful to real people, it isn't done.
 
 ---
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-mishra-dev/)
+[![Email](https://img.shields.io/badge/Email-Write%20to%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashmishra2147@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolioapp-xi-two.vercel.app)
+![Location](https://img.shields.io/badge/%F0%9F%93%8D-Ghaziabad%2C%20India-1f6feb?style=for-the-badge)
+
+</div>
+
 
 ## 🚀 Main Projects
 
