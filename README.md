@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=YASH%20MISHRA&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Live%20Platforms%20%C2%B7%20AI%20%26%20Voice%20Products&descAlignY=58&descSize=18" width="100%" />
+<img src="./banner.svg" width="100%" alt="Yash Mishra — Full-Stack Developer" />
 
-<a href="https://www.linkedin.com/in/yash-mishra-dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=58A6FF&center=true&vCenter=true&width=820&lines=I+don%27t+build+demos.+I+ship+live+platforms.;MyLAT+%26+HRMS+%E2%80%94+built%2C+led+%26+running+in+production;Now+building+Saarthi+%E2%80%94+AI+that+speaks+your+language" alt="Typing intro" /></a>
+<a href="https://www.linkedin.com/in/yash-mishra-dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=I+don%27t+build+demos.+I+ship+live+platforms.;MyLAT+%26+HRMS+%E2%80%94+built%2C+led+%26+running+in+production;Now+building+Saarthi+%E2%80%94+AI+that+speaks+your+language" alt="Typing intro" /></a>
 
 <br/>
 
@@ -145,4 +145,4 @@ Speak naturally — *"yeh mehnga hai, 1500 ke andar dusra dikhao"* — Saarthi u
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer&text=Open%20to%20full-stack%2C%20AI%20product%20%26%20platform%20opportunities&fontSize=20&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="./footer.svg" width="100%" alt="Open to full-stack, AI product and platform opportunities" />
