@@ -47,6 +47,8 @@ Registration → domain selection → protected study material → batch/slot bo
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-Proctoring-FF6F00?style=flat-square)
 
+[▶ Live platform](https://mylatindia.com/) · [GitHub repo](https://github.com/yash2595/LAT)
+
 </td>
 <td width="50%" valign="top">
 
@@ -115,7 +117,7 @@ Speak naturally — *"yeh mehnga hai, 1500 ke andar dusra dikhao"* — Saarthi u
 | 🛒 [Tech-It Shopify Manager](https://github.com/yash2595/Tech-It-Assignment) | Catalog manager on the real Shopify Admin GraphQL API | Next.js 14 · TypeScript · Zod |
 | ⚡ [Pokédex Explorer](https://github.com/yash2595/Pokemon-Internship-Assessment-) | Polished Pokédex on the live PokéAPI | React 19 · TypeScript · Tailwind |
 | 🎨 [Portfolio](https://portfolioapp-xi-two.vercel.app) | My portfolio website | Next.js · React · GSAP |
-| 🎓 InternBoot Website | Official InternBoot platform — programs, registration, ambassadors | HTML · CSS · JavaScript |
+| 🎓 [InternBoot Website](https://github.com/yash2595/internboot-website) | Official InternBoot platform — programs, registration, ambassadors | HTML · CSS · JavaScript |
 
 ---
 
