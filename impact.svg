@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Impact: 2 live platforms led, 5 main projects, 21 repositories">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161b2e"/>
+      <stop offset="1" stop-color="#241536"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="190" rx="18" fill="url(#card)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="200" y="88" font-size="62" font-weight="800" fill="#38bdf8">2</text>
+    <text x="200" y="128" font-size="21" font-weight="600" fill="#e5e7eb">Live platforms led</text>
+    <text x="200" y="156" font-size="17" fill="#9ca3af">MyLAT · HRMS</text>
+    <line x1="400" y1="35" x2="400" y2="155" stroke="#374151" stroke-width="2"/>
+    <text x="600" y="88" font-size="62" font-weight="800" fill="#a78bfa">5</text>
+    <text x="600" y="128" font-size="21" font-weight="600" fill="#e5e7eb">Main projects</text>
+    <text x="600" y="156" font-size="17" fill="#9ca3af">AI · Voice · Full-Stack</text>
+    <line x1="800" y1="35" x2="800" y2="155" stroke="#374151" stroke-width="2"/>
+    <text x="1000" y="88" font-size="62" font-weight="800" fill="#f472b6">21</text>
+    <text x="1000" y="128" font-size="21" font-weight="600" fill="#e5e7eb">Repositories built</text>
+    <text x="1000" y="156" font-size="17" fill="#9ca3af">Web · Desktop · AI</text>
+  </g>
+</svg>
